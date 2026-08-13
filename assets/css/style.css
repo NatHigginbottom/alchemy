@@ -270,6 +270,10 @@ section.dark h2, section.dark h1 { color: var(--white); }
 }
 .gallery-grid img:hover { opacity: 0.85; }
 
+/* keeps the sticky header from covering the top row when a paginated
+   gallery scrolls itself into view after Prev/Next */
+.gallery-grid[data-paginate] { scroll-margin-top: 100px; }
+
 .gallery-pagination {
   display: flex;
   align-items: center;
