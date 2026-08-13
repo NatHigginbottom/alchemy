@@ -181,8 +181,8 @@ var tourConfig = {
           "cssClass": "tour-media-hotspot",
           "media": {
             "type": "image",
-            "src": "../assets/images/gallery-slate/slate-06-full.jpg",
-            "caption": "Place your hand on a pillar of rust and broken faith."
+            "src": "../assets/images/tour-artworks/place.jpg",
+            "caption": "Rebecca Styles and Heather Mackay Young at Baile na Cille Church"
           }
         },
         {
