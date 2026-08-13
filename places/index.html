@@ -49,7 +49,7 @@
     <div class="section-title">
       <h2>Alchemy Virtual Tour</h2>
     </div>
-    <p class="tour-note">Take a virtual tour around the exhibition. Best viewed fullscreen (fullscreen button in the bottom right of the tour). Click the amber dots to move between rooms; smaller dots mark individual pieces.</p>
+    <p class="tour-note">Take a virtual tour around the exhibition. Best viewed fullscreen (fullscreen button in the bottom right of the tour). Click the amber dots to move between rooms; the pink pulsing dots open the artwork or poem behind them.</p>
     <div id="panorama"></div>
   </div>
 </section>
@@ -70,9 +70,22 @@
 </footer>
 
 <script src="../assets/js/nav.js"></script>
+<script src="../assets/js/lightbox.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/pannellum/2.5.6/pannellum.js"></script>
 <script src="../assets/js/tour-config.js"></script>
 <script>
+  // Wire up hotspots that have an associated artwork/audio clip so clicking
+  // them opens the shared lightbox, same behaviour as the original tour.
+  Object.values(tourConfig.scenes).forEach(function (scene) {
+    scene.hotSpots.forEach(function (hs) {
+      if (hs.media) {
+        hs.clickHandlerFunc = function (event, args) {
+          openLightbox(args.src, args.caption, args.type);
+        };
+        hs.clickHandlerArgs = hs.media;
+      }
+    });
+  });
   pannellum.viewer('panorama', tourConfig);
 </script>
 </body>

@@ -58,7 +58,12 @@ var tourConfig = {
           "yaw": 87.05,
           "type": "info",
           "text": "Resonate",
-          "cssClass": "tour-label-hotspot"
+          "cssClass": "tour-media-hotspot",
+          "media": {
+            "type": "image",
+            "src": "../assets/images/tour-artworks/resonate.jpg",
+            "caption": "Resonate, 150cm x 120cm, oil and gold leaf on linen"
+          }
         },
         {
           "pitch": -3.33,
@@ -79,7 +84,12 @@ var tourConfig = {
           "yaw": 29.09,
           "type": "info",
           "text": "Genesis",
-          "cssClass": "tour-label-hotspot"
+          "cssClass": "tour-media-hotspot",
+          "media": {
+            "type": "image",
+            "src": "../assets/images/tour-artworks/genesis.jpg",
+            "caption": "Genesis, 150cm x 120cm, oil, pigment, acrylic binder and marble dust on canvas"
+          }
         },
         {
           "pitch": -1.98,
@@ -93,7 +103,12 @@ var tourConfig = {
           "yaw": 334.49,
           "type": "info",
           "text": "Origin",
-          "cssClass": "tour-label-hotspot"
+          "cssClass": "tour-media-hotspot",
+          "media": {
+            "type": "image",
+            "src": "../assets/images/tour-artworks/origin.jpg",
+            "caption": "Origin, 150cm x 120cm, oil, pigment, acrylic binder and marble dust on canvas"
+          }
         },
         {
           "pitch": -12.73,
@@ -114,28 +129,48 @@ var tourConfig = {
           "yaw": 273.46,
           "type": "info",
           "text": "Crucible",
-          "cssClass": "tour-label-hotspot"
+          "cssClass": "tour-media-hotspot",
+          "media": {
+            "type": "image",
+            "src": "../assets/images/tour-artworks/crucible.jpg",
+            "caption": "Crucible, 150cm x 120cm, oil and gold leaf on linen"
+          }
         },
         {
           "pitch": -22.27,
           "yaw": 238.6,
           "type": "info",
           "text": "Salt",
-          "cssClass": "tour-label-hotspot"
+          "cssClass": "tour-media-hotspot",
+          "media": {
+            "type": "image",
+            "src": "../assets/images/tour-artworks/rock-salt.jpg",
+            "caption": "Rock Salt, 90cm x 25cm x 25cm, acrylic binder, pigment and bone char on canvas"
+          }
         },
         {
           "pitch": -5.18,
           "yaw": 182.86,
           "type": "info",
           "text": "Place",
-          "cssClass": "tour-label-hotspot"
+          "cssClass": "tour-media-hotspot",
+          "media": {
+            "type": "image",
+            "src": "../assets/images/tour-artworks/place.jpg",
+            "caption": "Place"
+          }
         },
         {
           "pitch": -18.78,
           "yaw": 124.01,
           "type": "info",
           "text": "Rock",
-          "cssClass": "tour-label-hotspot"
+          "cssClass": "tour-media-hotspot",
+          "media": {
+            "type": "image",
+            "src": "../assets/images/tour-artworks/rock-salt.jpg",
+            "caption": "Rock Salt, 90cm x 25cm x 25cm, acrylic binder, pigment and bone char on canvas"
+          }
         }
       ]
     },
@@ -163,7 +198,12 @@ var tourConfig = {
           "yaw": 233.19,
           "type": "info",
           "text": "Alchemy",
-          "cssClass": "tour-label-hotspot"
+          "cssClass": "tour-media-hotspot",
+          "media": {
+            "type": "audio",
+            "src": "../assets/audio/alchemy.mp3",
+            "caption": "Alchemy \u2014 read by Heather Mackay Young"
+          }
         },
         {
           "pitch": -18.94,
@@ -184,7 +224,12 @@ var tourConfig = {
           "yaw": 302.35,
           "type": "info",
           "text": "Enchanted",
-          "cssClass": "tour-label-hotspot"
+          "cssClass": "tour-media-hotspot",
+          "media": {
+            "type": "image",
+            "src": "../assets/images/tour-artworks/enchanted.jpg",
+            "caption": "Enchanted, 150cm x 120cm, pigment, acrylic binder, gold leaf and oil on canvas"
+          }
         },
         {
           "pitch": -5.81,
@@ -198,14 +243,24 @@ var tourConfig = {
           "yaw": 355.7,
           "type": "info",
           "text": "Aura",
-          "cssClass": "tour-label-hotspot"
+          "cssClass": "tour-media-hotspot",
+          "media": {
+            "type": "image",
+            "src": "../assets/images/tour-artworks/aura.jpg",
+            "caption": "Aura, 120cm x 150cm, oil and gold leaf on linen"
+          }
         },
         {
           "pitch": -17.03,
           "yaw": 20.96,
           "type": "info",
           "text": "landscape",
-          "cssClass": "tour-label-hotspot"
+          "cssClass": "tour-media-hotspot",
+          "media": {
+            "type": "image",
+            "src": "../assets/images/tour-artworks/landscape.png",
+            "caption": "Landscape"
+          }
         },
         {
           "pitch": -8.54,
@@ -219,7 +274,12 @@ var tourConfig = {
           "yaw": 40.26,
           "type": "info",
           "text": "Edge",
-          "cssClass": "tour-label-hotspot"
+          "cssClass": "tour-media-hotspot",
+          "media": {
+            "type": "audio",
+            "src": "../assets/audio/on-the-edge.mp3",
+            "caption": "On The Edge \u2014 read by Heather Mackay Young"
+          }
         }
       ]
     },
@@ -254,7 +314,12 @@ var tourConfig = {
           "yaw": 59.88,
           "type": "info",
           "text": "Enchanted 2",
-          "cssClass": "tour-label-hotspot"
+          "cssClass": "tour-media-hotspot",
+          "media": {
+            "type": "image",
+            "src": "../assets/images/tour-artworks/enchanted-2.jpg",
+            "caption": "Enchanted all over again, 150cm x 120cm, pigment, acrylic binder, gold leaf and oil on canvas"
+          }
         },
         {
           "pitch": -20.49,
@@ -310,7 +375,12 @@ var tourConfig = {
           "yaw": 7.61,
           "type": "info",
           "text": "Pilgrim",
-          "cssClass": "tour-label-hotspot"
+          "cssClass": "tour-media-hotspot",
+          "media": {
+            "type": "image",
+            "src": "../assets/images/tour-artworks/pilgrim.jpg",
+            "caption": "Pilgrim, 120cm x 150cm, oil and gold leaf on linen"
+          }
         },
         {
           "pitch": -3.79,
