@@ -171,7 +171,7 @@ section.dark h2, section.dark h1 { color: var(--white); }
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 48px;
-  align-items: center;
+  align-items: start;
 }
 @media (max-width: 800px) {
   .two-col { grid-template-columns: 1fr; }
@@ -207,8 +207,8 @@ section.dark h2, section.dark h1 { color: var(--white); }
   max-height: 340px;
   object-fit: cover;
 }
-.artist-card .social { margin-top: 12px; }
-.artist-card .social a {
+.social { margin-top: 14px; }
+.social a {
   display: inline-flex;
   width: 36px;
   height: 36px;
@@ -216,10 +216,11 @@ section.dark h2, section.dark h1 { color: var(--white); }
   border-radius: 50%;
   align-items: center;
   justify-content: center;
-  margin: 0 4px;
+  margin: 0 6px 0 0;
   color: var(--charcoal);
 }
-.artist-card .social a:hover { border-color: var(--amber); color: var(--amber); }
+.social a svg { width: 16px; height: 16px; fill: currentColor; }
+.social a:hover { border-color: var(--amber); color: var(--amber); }
 
 /* ---------- Video embed ---------- */
 .video-wrap {
