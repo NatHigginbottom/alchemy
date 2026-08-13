@@ -9,7 +9,7 @@ var tourConfig = {
     "scene1": {
       "title": "Empty Church",
       "type": "equirectangular",
-      "panorama": "/assets/images/tour/scene-1.jpg",
+      "panorama": "../assets/images/tour/scene-1.jpg",
       "hotSpots": [
         {
           "pitch": 0,
@@ -37,7 +37,7 @@ var tourConfig = {
     "scene2": {
       "title": "Foyer",
       "type": "equirectangular",
-      "panorama": "/assets/images/tour/scene-2.jpg",
+      "panorama": "../assets/images/tour/scene-2.jpg",
       "hotSpots": [
         {
           "pitch": -3.75,
@@ -142,7 +142,7 @@ var tourConfig = {
     "scene3": {
       "title": "Church Left",
       "type": "equirectangular",
-      "panorama": "/assets/images/tour/scene-3.jpg",
+      "panorama": "../assets/images/tour/scene-3.jpg",
       "hotSpots": [
         {
           "pitch": -2.16,
@@ -226,7 +226,7 @@ var tourConfig = {
     "scene4": {
       "title": "Church Right",
       "type": "equirectangular",
-      "panorama": "/assets/images/tour/scene-4.jpg",
+      "panorama": "../assets/images/tour/scene-4.jpg",
       "hotSpots": [
         {
           "pitch": -4.92,
