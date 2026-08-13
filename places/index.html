@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Place - Alchemy Exhibition</title>
+<meta name="description" content="Baile na Cille Church, Isle of Lewis — home of the Alchemy exhibition. Take a 360° virtual tour.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Oswald:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/pannellum/2.5.6/pannellum.css">
+</head>
+<body>
+
+<header id="site-header">
+  <div class="container">
+    <a href="/" class="site-logo">Alchemy</a>
+    <nav id="main-nav">
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/painting/">Paint</a></li>
+        <li><a href="/poetry/">Poetry</a></li>
+        <li><a href="/places/" aria-current="page">Place</a></li>
+      </ul>
+    </nav>
+    <button class="nav-toggle" aria-label="Toggle menu">&#9776;</button>
+  </div>
+</header>
+
+<div class="hero" style="background-image:url('/assets/images/hero/hero-places.jpg');">
+  <div class="hero-inner">
+    <h1>Baile na Cille Church</h1>
+    <p class="tagline">A living installation, undefined by time, form or purpose.</p>
+  </div>
+</div>
+
+<section>
+  <div class="container">
+    <div class="section-title">
+      <h2>Alchemy, the complete gallery of works</h2>
+      <p style="text-align:center; color:var(--grey);">View the complete works by order of curation</p>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="container">
+    <div class="section-title">
+      <h2>Alchemy Virtual Tour</h2>
+    </div>
+    <p class="tour-note">Take a virtual tour around the exhibition. Best viewed fullscreen (fullscreen button in the bottom right of the tour). Click the amber dots to move between rooms; smaller dots mark individual pieces.</p>
+    <div id="panorama"></div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="prose">
+      <p>Standing alone atop high ground and in defiance of the onslaught of the North Atlantic winds, Baile Na Cille church marks the site of thousands of years of sacred worship for the residents of Lewis. Built in 1829 to serve the parish of Uig beside the ruins of the former thatched church, in the style of Telford, the new design with its unusual inclusion of a gallery floor and gable end bell tower marked a striking and somewhat austere landmark for the people of Timsgarry. Eventually taken out of service by the church in the mid 1990&rsquo;s, the building was later sold to private owners Brian and Miranda Gayton who have a strong desire to return the use of this extraordinary building to the islanders through its ongoing re-incarnation as an arts venue. The building has now been chosen as the permanent venue for the islands&rsquo; new curatorial gallery project Hulabhaig, plans for regeneration are set to commence in 2023.</p>
+      <p style="text-align:center;"><a href="https://www.timsgarry.art/" class="btn" target="_blank" rel="noopener">Timsgarry.art</a></p>
+    </div>
+  </div>
+</section>
+
+<footer id="main-footer">
+  <div class="container">
+    Site Powered by <a href="http://www.comutiny.co.uk/" target="_blank" rel="noopener">CoMutiny</a> &ndash; &copy; Alchemy Exhibition 2022
+  </div>
+</footer>
+
+<script src="/assets/js/nav.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pannellum/2.5.6/pannellum.js"></script>
+<script src="/assets/js/tour-config.js"></script>
+<script>
+  pannellum.viewer('panorama', tourConfig);
+</script>
+</body>
+</html>
